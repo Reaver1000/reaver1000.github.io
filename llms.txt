@@ -11,6 +11,7 @@ He is looking for: junior AI engineer, automation engineer, data analyst, QA aut
 - GitHub: https://github.com/Reaver1000
 - LinkedIn: https://www.linkedin.com/in/david-a-buchan/
 - Site: https://reaver1000.github.io/
+- Newsletter (daily remote jobs outside the US, his own measurement pipeline): https://remotenotamerica.substack.com
 - Articles: https://dev.to/reaver1000
 - Hugging Face profile: https://huggingface.co/reaver1000
 - Hugging Face forum (technical discussion history): https://discuss.huggingface.co/u/reaver1000
