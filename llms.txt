@@ -19,6 +19,7 @@ He is looking for: junior AI engineer, automation engineer, data analyst, QA aut
 - Kaggle: https://www.kaggle.com/davidbuchan1000
 - daily.dev: https://daily.dev/davidbuchan
 - CoderLegion (imported technical articles): https://coderlegion.com/user/reaver1000
+- AI Lounge (AI builder community profile): https://ai.lounge.ai/@reaver1000
 
 ## Key projects
 - ETL Data Pipeline: tested composable Python ETL framework with CI — https://github.com/Reaver1000/etl-data-pipeline
