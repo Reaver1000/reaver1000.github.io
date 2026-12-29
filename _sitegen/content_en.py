@@ -94,7 +94,7 @@ HOME = {
                 "sign-in is verified server-side and access is controlled by a local allow-list. "
                 "Workplace templates adapt the hierarchy labels and issue types from workshop to "
                 "warehouse, hospital ward, office, kitchen, data centre, lab, construction site, "
-                "farm or small shop. A stock tab built for a 10,000 item catalogue lets staff "
+                "farm or small shop. A stock tab built for a small shop lets staff "
                 "count what is physically on the shelf, tied to the exact location, and lets a "
                 "manager request a walk-round of one section. Counts land on the manager dashboard "
                 "within seconds, with low-stock items and an order list ready to export as CSV."
@@ -102,7 +102,7 @@ HOME = {
             "proofs": [
                 "46 Vitest tests and 5 Playwright specs",
                 "At-least-once offline sync",
-                "10,000 item stock catalogue, filtered in SQLite",
+                "Shop stock catalogue, filtered in SQLite",
                 "WCAG 2.2 AA, 100 Lighthouse accessibility",
                 "Dockerfile and Fly.io config",
             ],
@@ -312,7 +312,7 @@ HOME = {
              "in IndexedDB, sync when the connection returns, and carry no author, device or "
              "session column, so a report cannot be attributed to its reporter. It meets WCAG "
              "2.2 AA and comes with 46 Vitest tests and 5 Playwright specs. A stock tab for small "
-             "shops holds a 10,000 item catalogue with shelf locations and inline counts. Managers "
+             "shops holds a product catalogue with shelf locations and inline counts. Managers "
              "can request a walk-round of one section; staff counts and low-stock items appear on "
              "the dashboard within seconds, and JSON plus CSV exports feed an order list. A "
              "quantity is the last time someone looked at that shelf, not a live till feed."],

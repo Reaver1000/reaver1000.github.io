@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NodeTrak case study · Offline-first anonymous fault reporting · David Buchan</title>
-<meta name="description" content="How David Buchan designed and built NodeTrak: an offline-first PWA for anonymous factory-floor fault reporting with schema-level anonymity, IndexedDB sync, Google OAuth, a 10,000 item stock catalogue for small shops, WCAG 2.2 AA and 46 Vitest plus 5 Playwright tests.">
+<meta name="description" content="How David Buchan designed and built NodeTrak: an offline-first PWA for anonymous factory-floor fault reporting with schema-level anonymity, IndexedDB sync, Google OAuth, a stock catalogue for small shops, WCAG 2.2 AA and 46 Vitest plus 5 Playwright tests.">
 <meta name="author" content="David Buchan">
 <meta name="theme-color" content="#08111f">
 <link rel="canonical" href="https://reaver1000.github.io/work/nodetrak/">
@@ -44,7 +44,7 @@
       "@id": "https://reaver1000.github.io/work/nodetrak/#article",
       "url": "https://reaver1000.github.io/work/nodetrak/",
       "headline": "NodeTrak case study",
-      "description": "How David Buchan designed and built NodeTrak: an offline-first PWA for anonymous factory-floor fault reporting with schema-level anonymity, IndexedDB sync, Google OAuth, a 10,000 item stock catalogue for small shops, WCAG 2.2 AA and 46 Vitest plus 5 Playwright tests.",
+      "description": "How David Buchan designed and built NodeTrak: an offline-first PWA for anonymous factory-floor fault reporting with schema-level anonymity, IndexedDB sync, Google OAuth, a stock catalogue for small shops, WCAG 2.2 AA and 46 Vitest plus 5 Playwright tests.",
       "inLanguage": "en",
       "datePublished": "2026-12-29",
       "dateModified": "2026-12-28",
@@ -197,7 +197,7 @@
 <li><strong>Bring machines back online.</strong> A resolution event closes an open failure and calculates how long the machine was down.</li>
 <li><strong>Machine registry and QR labels.</strong> Managers maintain the hierarchy, retire machines without losing history, and print QR labels that open the report wizard on a specific machine.</li>
 <li><strong>Workplace setup templates.</strong> A setup step sets the four hierarchy labels and issue types for the chosen environment: manufacturing workshop, fulfilment warehouse, hospital ward, office, kitchen, data centre, lab, construction site, farm or small shop.</li>
-<li><strong>Stock counts for a small shop.</strong> A catalogue of 10,000 items loads from a supplier or ordering CSV and keeps a shelf location for every item. Staff type what is physically on the shelf straight into the list and press Enter to move on. SQLite search, filters and pages of 25 rows keep the list fast on a phone. Managers set reorder and target levels, review low or out items on the dashboard and export an order list as CSV. Counts are anonymous like fault reports, and every row shows when someone last looked.</li>
+<li><strong>Stock counts for a small shop.</strong> A shop catalogue loads from a supplier or ordering CSV and keeps a shelf location for every item. Staff type what is physically on the shelf straight into the list and press Enter to move on. SQLite search, filters and pages of 25 rows keep the list fast on a phone. Managers set reorder and target levels, review low or out items on the dashboard and export an order list as CSV. Counts are anonymous like fault reports, and every row shows when someone last looked.</li>
 <li><strong>Walk-rounds and ordering.</strong> A manager asks for one section to be counted when it is quiet. Staff start the walk, work down the section in shelf order, hide rows already counted in that walk and pause whenever a customer needs them. Low-stock and recently counted items reach the dashboard within seconds. The same JSON and CSV export is the hook for an order system; predictive ordering is not built in.</li>
 <li><strong>Access control.</strong> Google sign-in, a local allow-list, role-based access and server-side sessions held in HTTP-only cookies.</li>
 </ul>
@@ -237,9 +237,9 @@ if (res.ok) {
 <h3>Accessibility is part of done</h3>
 <p>Automated tools check at most about half of the WCAG criteria, so the audit used four methods: Lighthouse and axe for machine-decidable checks, manual keyboard traversal and NVDA screen-reader testing. After unrelated feature work a re-audit found three new failures, which is a useful reminder that conformance belongs to the current version of the code. The final interface scores 100 for accessibility.</p>
 
-<h3>Ten thousand items should not feel like a spreadsheet</h3>
-<p>A stock list that renders every row at once is unusable on a phone at the end of an aisle. The catalogue stays on the server. Search, area, status and category filters run in SQLite, the browser receives 25 rows at a time, and a walk-round narrows the list to one section in shelf order. Counting is a single input on each row: press Enter to save and focus moves to the next item that still needs counting. A filter hides rows already counted in the current walk, which turns a 2,400 item section into a list of what is left.</p>
-<p>The manager side reads the same tables. Low stock is a SQL condition over the cached last count and the reorder level, so the dashboard, the ordering CSV and the filtered list cannot disagree. Suggested order quantities come from the target level when one is set. A 10,000 row import took about eight seconds on my laptop, and filtered list queries returned in about 10 ms.</p>
+<h3>A full shelf catalogue should not feel like a spreadsheet</h3>
+<p>A stock list that renders every row at once is unusable on a phone at the end of an aisle. The catalogue stays on the server. Search, area, status and category filters run in SQLite, the browser receives 25 rows at a time, and a walk-round narrows the list to one section in shelf order. Counting is a single input on each row: press Enter to save and focus moves to the next item that still needs counting. A filter hides rows already counted in the current walk, which turns a busy section into a list of what is left.</p>
+<p>The manager side reads the same tables. Low stock is a SQL condition over the cached last count and the reorder level, so the dashboard, the ordering CSV and the filtered list cannot disagree. Suggested order quantities come from the target level when one is set. The public demo holds 250 products across 21 shelves, with the same filters driving the dashboard, the ordering CSV and the walk-round lists.</p>
 
 <p class="case-label">04 / Evidence</p>
 <h2>What is tested, and how it runs.</h2>

@@ -101,15 +101,15 @@ HOME = {
                 "für den Arbeitsort passen die Bezeichnungen der Ebenen und die Störungsarten "
                 "an, von Werkstatt über Lager, Krankenhausstation, Büro, Küche, Rechenzentrum "
                 "und Labor bis zur Baustelle, Farm oder zum kleinen Laden. Ein Bestands-Tab für "
-                "einen Katalog mit 10.000 Artikeln lässt Mitarbeitende zählen, was im Regal steht, "
-                "mit genauer Stelle, und Manager einen Rundgang für einen Abschnitt anfragen. Die "
+                "kleine Läden lässt Mitarbeitende zählen, was im Regal steht, mit genauer Stelle, "
+                "und Manager einen Rundgang für einen Abschnitt anfragen. Die "
                 "Zahlen erscheinen innerhalb von Sekunden im Dashboard, zusammen mit Artikeln "
                 "unter Meldebestand und einer Bestellliste als CSV-Export."
             ),
             "proofs": [
                 "46 Vitest-Tests und 5 Playwright-Specs",
                 "Offline-Sync mit At-least-once-Zustellung",
-                "10.000 Artikel im Bestands-Katalog, in SQLite gefiltert",
+                "Bestands-Katalog für kleine Läden, in SQLite gefiltert",
                 "WCAG 2.2 AA, 100 Punkte Lighthouse-Barrierefreiheit",
                 "Dockerfile und Fly.io-Konfiguration",
             ],
@@ -325,8 +325,8 @@ HOME = {
              "warten in IndexedDB, synchronisieren bei Netzrückkehr und enthalten keine Spalte "
              "für Verfasser, Gerät oder Sitzung, sodass eine Meldung nicht einer Person "
              "zugeordnet werden kann. Die App erfüllt WCAG 2.2 AA und kommt mit 46 Vitest-Tests "
-             "und 5 Playwright-Specs. Ein Bestands-Tab für kleine Läden hält einen Katalog mit "
-             "10.000 Artikeln samt Regalplätzen und direkter Zählung. Manager können einen "
+             "und 5 Playwright-Specs. Ein Bestands-Tab für kleine Läden hält einen Produktkatalog "
+             "samt Regalplätzen und direkter Zählung. Manager können einen "
              "Rundgang für einen Abschnitt anfragen; Zählungen und Artikel unter Meldebestand "
              "erscheinen innerhalb von Sekunden im Dashboard, und JSON- sowie CSV-Exporte "
              "speisen eine Bestellliste. Eine Menge ist der letzte Blick aufs Regal, kein "

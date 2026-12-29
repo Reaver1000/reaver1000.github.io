@@ -77,7 +77,7 @@ li::marker {{ color: #b8430b; }}
       <ul>
         <li>Designed and built schema-level anonymity: the logs table has no author, device or session column, so a report cannot be attributed to its reporter.</li>
         <li>Captured reports in IndexedDB and synced them with at-least-once delivery, clearing the local queue only after server confirmation.</li>
-        <li>Built manager dashboard with Pareto ranking, downtime pairing from failure and resolution events, QR machine labels, workplace setup templates for ten environments and a stock tab for small shops with a 10,000 item CSV catalogue, inline shelf counts, manager walk-rounds, live dashboard updates and CSV/JSON export for order systems.</li>
+        <li>Built manager dashboard with Pareto ranking, downtime pairing from failure and resolution events, QR machine labels, workplace setup templates for ten environments and a stock tab for small shops with a CSV-loadable product catalogue, inline shelf counts, manager walk-rounds, live dashboard updates and CSV/JSON export for order systems.</li>
         <li>46 Vitest tests (25 unit, 21 integration) plus 5 Playwright specs; WCAG 2.2 AA and 100 Lighthouse accessibility; Docker and Fly.io config; MIT licence.</li>
       </ul>
     </div>

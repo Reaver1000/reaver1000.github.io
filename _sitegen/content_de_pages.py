@@ -189,7 +189,7 @@ CASE_NODETRAK = {
     "description": (
         "Wie David Buchan NodeTrak entworfen und gebaut hat: eine offline-first PWA für anonyme "
         "Störungsmeldungen in der Fabrikhalle, mit Anonymität auf Schemaebene, IndexedDB-Sync, "
-        "Google OAuth, einem Bestands-Katalog mit 10.000 Artikeln für kleine Läden, WCAG 2.2 AA "
+        "Google OAuth, einem Bestands-Katalog für kleine Läden, WCAG 2.2 AA "
         "und 46 Vitest- plus 5 Playwright-Tests."
     ),
     "og_title": "NodeTrak-Fallstudie · David Buchan",
@@ -238,7 +238,7 @@ CASE_NODETRAK = {
 <li><strong>Maschinen wieder online melden.</strong> Ein Auflösungsereignis schließt einen offenen Fehler und berechnet die Stillstandszeit.</li>
 <li><strong>Maschinenregister und QR-Etiketten.</strong> Manager pflegen die Hierarchie, legen Maschinen still, ohne Historie zu verlieren, und drucken QR-Etiketten, die den Meldeassistenten direkt für eine Maschine öffnen.</li>
 <li><strong>Vorlagen für den Arbeitsort.</strong> Ein Einrichtungsschritt setzt die vier Ebenenbezeichnungen und die Störungsarten für die gewählte Umgebung: Fertigungswerkstatt, Logistiklager, Krankenhausstation, Büro, Küche, Rechenzentrum, Labor, Baustelle, Farm oder kleiner Laden.</li>
-<li><strong>Bestandszählung für einen kleinen Laden.</strong> Ein Katalog mit 10.000 Artikeln kommt per CSV vom Lieferanten oder Bestellsystem und behält für jeden Artikel einen Regalplatz. Mitarbeitende tippen direkt in die Liste, was körperlich im Regal steht, und drücken Enter, um weiterzugehen. SQLite-Suche, Filter und Seiten mit 25 Zeilen halten die Liste auf dem Handy schnell. Manager setzen Melde- und Zielbestand, sehen Artikel unter Meldebestand im Dashboard und exportieren eine Bestellliste als CSV. Zählungen sind wie Störungsmeldungen anonym, und jede Zeile zeigt, wann zuletzt jemand nachgesehen hat.</li>
+<li><strong>Bestandszählung für einen kleinen Laden.</strong> Ein Laden-Katalog kommt per CSV vom Lieferanten oder Bestellsystem und behält für jeden Artikel einen Regalplatz. Mitarbeitende tippen direkt in die Liste, was körperlich im Regal steht, und drücken Enter, um weiterzugehen. SQLite-Suche, Filter und Seiten mit 25 Zeilen halten die Liste auf dem Handy schnell. Manager setzen Melde- und Zielbestand, sehen Artikel unter Meldebestand im Dashboard und exportieren eine Bestellliste als CSV. Zählungen sind wie Störungsmeldungen anonym, und jede Zeile zeigt, wann zuletzt jemand nachgesehen hat.</li>
 <li><strong>Rundgänge und Bestellung.</strong> Ein Manager fragt einen Abschnitt für eine ruhige Minute an. Mitarbeitende starten den Rundgang, arbeiten den Abschnitt in Regalreihenfolge ab, blenden bereits gezählte Zeilen aus und pausieren, wenn Kundschaft kommt. Artikel unter Meldebestand und zuletzt gezählte Artikel erreichen das Dashboard innerhalb von Sekunden. Derselbe JSON- und CSV-Export ist die Schnittstelle für ein Bestellsystem; eine vorausschauende Bestellung ist nicht eingebaut.</li>
 <li><strong>Zugriffskontrolle.</strong> Google-Anmeldung, lokale Allowlist, rollenbasierter Zugriff und serverseitige Sitzungen in HTTP-only-Cookies.</li>
 </ul>
@@ -278,9 +278,9 @@ if (res.ok) {
 <h3>Barrierefreiheit gehört zum Fertigsein</h3>
 <p>Automatisierte Werkzeuge prüfen höchstens etwa die Hälfte der WCAG-Kriterien. Daher nutzte das Audit vier Methoden: Lighthouse und axe für maschinell entscheidbare Prüfungen, manuelle Tastaturnavigation und Screenreader-Tests mit NVDA. Nach unabhängiger Feature-Arbeit fand ein erneutes Audit drei neue Fehler, ein guter Hinweis darauf, dass Konformität zur aktuellen Codeversion gehört. Die finale Oberfläche erreicht 100 Punkte bei der Barrierefreiheit in Lighthouse.</p>
 
-<h3>Zehntausend Artikel dürfen sich nicht wie eine Tabelle anfühlen</h3>
-<p>Eine Bestandsliste, die alle Zeilen auf einmal rendert, ist am Ende eines Gangs auf dem Handy unbrauchbar. Der Katalog bleibt auf dem Server. Suche, Bereichs-, Status- und Kategoriefilter laufen in SQLite, der Browser erhält 25 Zeilen auf einmal, und ein Rundgang verengt die Liste auf einen Abschnitt in Regalreihenfolge. Gezählt wird in einem einzigen Eingabefeld pro Zeile: Enter speichert und setzt den Fokus auf den nächsten Artikel, der noch gezählt werden muss. Ein Filter blendet bereits gezählte Zeilen aus, sodass aus einem Abschnitt mit 2.400 Artikeln eine Liste dessen wird, was noch fehlt.</p>
-<p>Die Manager-Seite liest dieselben Tabellen. Niedriger Bestand ist eine SQL-Bedingung über die zwischengespeicherte letzte Zählung und den Meldebestand, damit Dashboard, Bestell-CSV und gefilterte Liste nicht auseinanderlaufen. Vorgeschlagene Bestellmengen kommen aus dem Zielbestand, wenn einer gesetzt ist. Der Import von 10.000 Zeilen dauerte auf meinem Laptop etwa acht Sekunden, gefilterte Listenabfragen brauchten rund 10 ms.</p>
+<h3>Ein voller Regal-Katalog darf sich nicht wie eine Tabelle anfühlen</h3>
+<p>Eine Bestandsliste, die alle Zeilen auf einmal rendert, ist am Ende eines Gangs auf dem Handy unbrauchbar. Der Katalog bleibt auf dem Server. Suche, Bereichs-, Status- und Kategoriefilter laufen in SQLite, der Browser erhält 25 Zeilen auf einmal, und ein Rundgang verengt die Liste auf einen Abschnitt in Regalreihenfolge. Gezählt wird in einem einzigen Eingabefeld pro Zeile: Enter speichert und setzt den Fokus auf den nächsten Artikel, der noch gezählt werden muss. Ein Filter blendet bereits gezählte Zeilen aus, sodass aus einem vollen Abschnitt eine Liste dessen wird, was noch fehlt.</p>
+<p>Die Manager-Seite liest dieselben Tabellen. Niedriger Bestand ist eine SQL-Bedingung über die zwischengespeicherte letzte Zählung und den Meldebestand, damit Dashboard, Bestell-CSV und gefilterte Liste nicht auseinanderlaufen. Vorgeschlagene Bestellmengen kommen aus dem Zielbestand, wenn einer gesetzt ist. Die öffentliche Demo enthält 250 Produkte auf 21 Regalen; dieselben Filter treiben Dashboard, Bestell-CSV und Rundgang-Listen.</p>
 
 <p class="case-label">04 / Belege</p>
 <h2>Was getestet ist und wie es läuft.</h2>
