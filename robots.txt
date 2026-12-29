@@ -1,11 +1,9 @@
 # robots.txt for https://reaver1000.github.io/
-# This site WELCOMES AI crawlers and search engines.
-# Recruiters use AI assistants; being crawlable is the point.
+# This site welcomes AI crawlers and search engines.
 
 User-agent: *
 Allow: /
 
-# Explicit allow for known AI/LLM crawlers
 User-agent: GPTBot
 Allow: /
 

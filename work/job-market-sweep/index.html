@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-feed-url="https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/main/data/site_feed.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Sweep case study · A job-market pipeline that proves its numbers · David Buchan</title>
+<meta name="description" content="How David Buchan built The Daily Sweep: a daily pipeline that reads 1,372 employer job boards, proves each posting&#x27;s region, tracks 146,000+ URLs and publishes a dashboard, a newsletter and an MCP server.">
+<meta name="author" content="David Buchan">
+<meta name="theme-color" content="#08111f">
+<link rel="canonical" href="https://reaver1000.github.io/work/job-market-sweep/">
+<link rel="alternate" hreflang="en" href="https://reaver1000.github.io/work/job-market-sweep/">
+<link rel="alternate" hreflang="de" href="https://reaver1000.github.io/de/work/job-market-sweep/">
+<link rel="alternate" hreflang="x-default" href="https://reaver1000.github.io/work/job-market-sweep/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Daily Sweep case study · David Buchan">
+<meta property="og:description" content="1,372 employer boards, 62,000+ live postings, proven regions. A pipeline that checks claims instead of repeating them.">
+<meta property="og:url" content="https://reaver1000.github.io/work/job-market-sweep/">
+<meta property="og:image" content="https://reaver1000.github.io/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308111f'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff6a1a'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://reaver1000.github.io/#website",
+      "url": "https://reaver1000.github.io/",
+      "name": "David Buchan",
+      "inLanguage": [
+        "en",
+        "de"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://reaver1000.github.io/work/job-market-sweep/#article",
+      "url": "https://reaver1000.github.io/work/job-market-sweep/",
+      "headline": "The Daily Sweep case study",
+      "description": "How David Buchan built The Daily Sweep: a daily pipeline that reads 1,372 employer job boards, proves each posting's region, tracks 146,000+ URLs and publishes a dashboard, a newsletter and an MCP server.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-28",
+      "author": {
+        "@id": "https://reaver1000.github.io/#person"
+      },
+      "publisher": {
+        "@id": "https://reaver1000.github.io/#person"
+      },
+      "mainEntityOfPage": "https://reaver1000.github.io/work/job-market-sweep/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://reaver1000.github.io/#person",
+      "name": "David Buchan",
+      "alternateName": "David A. Buchan",
+      "jobTitle": "AI engineer",
+      "description": "AI engineer in Erfurt, Germany, building LLM tools, MCP servers, offline-first applications and daily data pipelines. 13+ years in operations and systems. Open to remote AI, data and automation roles in Germany and the UK.",
+      "email": "mailto:davidbuchan1000@googlemail.com",
+      "url": "https://reaver1000.github.io/",
+      "image": "https://reaver1000.github.io/assets/og-card.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Erfurt",
+        "addressRegion": "Thuringia",
+        "addressCountry": "DE"
+      },
+      "knowsLanguage": [
+        "en",
+        "de"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "The Open University"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "BSc (Hons) Computing & IT, Upper Second-class Honours (2:1)",
+        "dateCreated": "2026"
+      },
+      "knowsAbout": [
+        "AI engineering",
+        "LLM API integration",
+        "Model Context Protocol (MCP)",
+        "Claude skills",
+        "structured extraction",
+        "LLM evaluation harnesses",
+        "Python",
+        "SQL",
+        "ETL pipelines",
+        "data engineering",
+        "n8n workflow automation",
+        "Playwright test automation",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "offline-first web applications",
+        "Progressive Web Apps",
+        "OAuth 2.0",
+        "WCAG 2.2 accessibility",
+        "fine-tuning computer vision models",
+        "YOLO object detection",
+        "vision model training and evaluation"
+      ],
+      "sameAs": [
+        "https://github.com/Reaver1000",
+        "https://www.linkedin.com/in/david-a-buchan/",
+        "https://dev.to/reaver1000",
+        "https://remotenotamerica.substack.com",
+        "https://news.ycombinator.com/user?id=reaver1000",
+        "https://daily.dev/davidbuchan",
+        "https://coderlegion.com/user/reaver1000",
+        "https://ai.lounge.ai/@reaver1000"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reaver1000.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://reaver1000.github.io/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Daily Sweep",
+          "item": "https://reaver1000.github.io/work/job-market-sweep/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head><body class="lang-en" data-max-age-days="3" data-shortlist-url="https://github.com/Reaver1000/remote-jobs-outside-the-us" data-view-role="View role" data-role-closed="Role closed? See today&#x27;s live list" data-checked="checked" data-listed="listed" data-stale-cta="Today&#x27;s verified shortlist" data-stale-hint="The last sweep is more than three days old, so role links are hidden here. The current verified list lives on GitHub." data-stale-link="Open the live shortlist">
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="nav-in container">
+    <a class="brand" href="/" aria-label="David Buchan">
+      <span class="brand-dot" aria-hidden="true"></span><span>David Buchan</span>
+    </a>
+    <div class="nav-links">
+      <a href="/#work">Work</a>
+      <a href="/about/">About</a>
+      <a href="/#live">Live data</a>
+      <a href="/#faq">FAQ</a>
+    </div>
+    <div class="nav-right">
+      <a class="lang-switch" href="/de/work/job-market-sweep/" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+      <a class="nav-cv" href="/assets/david-buchan-cv.pdf" download>CV</a>
+      <a class="nav-cta" href="mailto:davidbuchan1000@googlemail.com">Email me</a>
+    </div>
+  </div>
+</nav>
+<main id="main"><header class="page-head case-head">
+  <div class="container">
+    <p class="crumb-line"><a href="/#work">← Work</a></p>
+    <p class="kicker" data-reveal>Case study · Data pipeline and publishing · 2026</p>
+    <h1 data-reveal style="--d:80ms">The Daily Sweep</h1>
+    <p class="role big" data-reveal style="--d:140ms">A daily job-market pipeline that publishes only what it can prove.</p>
+    <p class="lead" data-reveal style="--d:200ms">A job listing can say Remote and still be closed to anyone outside the United States. A junior advert can hide a five-year experience bar in the small print. Most adverts never mention pay. I built The Daily Sweep to check those claims instead of repeating them.</p>
+    <dl class="facts page-facts" data-reveal style="--d:280ms"><div class="fact"><dt>Role</dt><dd>Sole builder and daily operator</dd></div><div class="fact"><dt>Inputs</dt><dd>1,372 employer boards across 12 sources</dd></div><div class="fact"><dt>Snapshot</dt><dd>62,249 live postings · 1,705 companies</dd></div><div class="fact"><dt>Outputs</dt><dd>Dashboard, newsletter, verified role feed, MCP server</dd></div></dl>
+  </div>
+</header>
+<article class="case-body">
+  <div class="container">
+    
+    <div class="article-body">
+      
+<p class="case-label">01 / The problem</p>
+<h2>My own job search kept hitting the same questions.</h2>
+<p>Is this role really open to me in Germany, and is it still live? What does the market actually pay and ask for? No job board answers those questions consistently, and aggregators blur the difference between a role posted yesterday and one that has been open for three months. I wanted the underlying data with the unprovable rows removed, so I built the pipeline I wanted to use.</p>
+
+<p class="case-label">02 / How it works</p>
+<h2>Five stages, every number accountable.</h2>
+<div class="pipe-wrap" aria-hidden="false">
+  <aside class="pipe-visual" aria-hidden="true">
+    <span class="pipe-label">Stage</span>
+    <div class="pipe-num" id="pipe-num">01</div>
+    <div class="pipe-kicker" id="pipe-kicker">Sweep</div>
+    <h3 id="pipe-title">12 sources, one run.</h3>
+    <div class="chips" id="pipe-chips"></div>
+    <div class="pipe-progress"><span id="pipe-bar"></span></div>
+  </aside>
+  <ol class="pipe-steps">
+    <li class="pipe-step" data-index="0"><div class="step-head"><span class="step-num">01</span><span class="step-kicker">Sweep</span></div><h3>12 sources, one run.</h3><p>ATS boards, UK and Germany job lanes, Freehire and other public sources land in the same run. The latest run gave 61,546 raw ATS roles from 1,372 boards. Boards that fail are logged as failures, not filled in.</p><div class="chips"><span class="chip">1,372 boards</span><span class="chip">12 sources</span><span class="chip">3 min scan</span></div></li>
+    <li class="pipe-step" data-index="1"><div class="step-head"><span class="step-num">02</span><span class="step-kicker">Prove</span></div><h3>Unknown is not a region.</h3><p>Each row has to earn its country. Workday rows are read from the JSON-LD country, Greenhouse from the board office, Ashby and Adzuna from their own fields. A 403 or 429 means unknown. Unknown rows are dropped from the free shortlist and from the Other section.</p><div class="chips"><span class="chip">Workday JSON-LD</span><span class="chip">Greenhouse office</span><span class="chip">429 = unknown</span></div></li>
+    <li class="pipe-step" data-index="2"><div class="step-head"><span class="step-num">03</span><span class="step-kicker">Snapshot</span></div><h3>62,249 rows that survive.</h3><p>After deduplication and the US guards, the snapshot holds 62,249 live postings across 1,705 companies and 12 sources. Every URL is tracked across 35 daily snapshots: 146,352 seen in total, 84,103 now closed.</p><div class="chips"><span class="chip">62,249 live</span><span class="chip">1,705 companies</span><span class="chip">146,352 tracked</span></div></li>
+    <li class="pipe-step" data-index="3"><div class="step-head"><span class="step-num">04</span><span class="step-kicker">Read</span></div><h3>Then the boring questions get answers.</h3><p>The analysis answers what a job seeker needs to know: how much is remote (14.1%), how much is stale or ghost-aged (13.3% at 90+ days), how rarely pay is disclosed (19.8%), and how often junior ads hide their years bar (83.2%).</p><div class="chips"><span class="chip">14.1% remote</span><span class="chip">13.3% at 90+ days</span><span class="chip">83.2% no years bar</span></div></li>
+    <li class="pipe-step" data-index="4"><div class="step-head"><span class="step-num">05</span><span class="step-kicker">Publish</span></div><h3>One run, several outputs.</h3><p>The same snapshot feeds a static dashboard, the free and paid Substack issues, and Job Market MCP, where eight tools query the data on demand. This website also reads a verified role feed generated from the same run.</p><div class="chips"><span class="chip">Dashboard</span><span class="chip">Substack</span><span class="chip">MCP</span><span class="chip">Verified feed</span></div></li>
+  </ol>
+</div>
+
+<p class="case-label">03 / What keeps it honest</p>
+<h2>Rules that cost me rows, and why they stayed.</h2>
+<ul>
+<li><strong>A failed sweep is not published.</strong> If the raw crawl comes back broken, with a shrunken role count and hundreds of board failures, the day waits for a re-run. A short issue would be worse than a late one.</li>
+<li><strong>Unknown is never proof.</strong> When a Workday or Adzuna page rates limits the request, the row is marked unknown and dropped from the free list. It is not treated as not-US just because the check failed.</li>
+<li><strong>Free slots need positive proof.</strong> Every free role must pass a provider-level region check, an employer can take at most two free slots, and a ledger stops any role from repeating. On 28 December 2026, all ten free picks were non-US, including two Workday rows proven from cached JSON-LD country data.</li>
+<li><strong>No claim without a check.</strong> Regions, pay disclosure, ghost ages and experience bars are computed from the snapshot by separate report scripts and cross-checked each day. When a US-only role slipped through once, the fix went into the shared suppression list so it could not return.</li>
+<li><strong>Fresh links on this site.</strong> The portfolio fetches the latest feed at load, shows roles checked by HTTP against the employer page or provider API, marks unverified ones as listed rather than checked, and hides role links entirely when the newest snapshot is more than three days old.</li>
+</ul>
+
+<p class="case-label">04 / Results</p>
+<h2>A snapshot you can inspect.</h2>
+<ul>
+<li><strong>62,249 live postings</strong> from <strong>1,705 companies</strong> across <strong>12 sources</strong> in the 28 December 2026 snapshot.</li>
+<li><strong>14.1% advertise remote</strong> (8,781 postings).</li>
+<li><strong>19.8% disclose pay</strong> across 34,627 ads scanned.</li>
+<li><strong>83.2% of junior-titled ads state no years bar</strong> (262 ads checked).</li>
+<li><strong>18.1% are 60+ days old</strong> (11,264 postings) and <strong>13.3% are 90+ days old</strong> (8,280 postings).</li>
+<li><strong>146,352 unique URLs</strong> tracked across 35 daily snapshots; 84,103 are now closed.</li>
+<li><strong>Verified role feed</strong> delivered to this site with per-role HTTP checks; stale roles disappear after three days.</li>
+</ul>
+<p>The daily free shortlist is archived in the public remote-jobs-outside-the-us repository. This site reads a verified role feed from the same snapshot, so the roles shown on the home page are checked against the latest run.</p>
+
+<p class="case-label">05 / What I would do next</p>
+<h2>Where the pipeline goes from here.</h2>
+<p>I want to add more ATS providers, move the deduplication to a proper warehouse layer, and build a longitudinal view of how long roles stay open by company and region. A small employer-facing API for salary and experience bars would also be useful, since the same data that helps candidates tells employers where their adverts are losing people.</p>
+
+      <div class="case-links-box">
+        <p class="mini-label">Links and evidence</p>
+        <div class="case-link-row"><a class="case-link-row-item link-arrow" href="https://remotenotamerica.substack.com" target="_blank" rel="noopener noreferrer">Newsletter: Remote, Not America <span aria-hidden="true">↗</span></a><a class="case-link-row-item link-arrow" href="https://github.com/Reaver1000/remote-jobs-outside-the-us" target="_blank" rel="noopener noreferrer">Free archive on GitHub <span aria-hidden="true">↗</span></a><a class="case-link-row-item link-arrow" href="/work/job-market-mcp/">Job Market MCP case study <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </div>
+    <a class="next-case" href="/work/job-market-mcp/">
+      <span class="mini-label">Next case study</span>
+      <span class="next-title">Job Market MCP <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</article>
+<section class="s-contact" id="contact">
+  <div class="container">
+    <p class="sec-label" data-reveal>06 / Contact</p>
+    <h2 class="display" data-reveal>Hiring for an AI, data or automation role?</h2>
+    <p class="contact-lead" data-reveal style="--d:80ms">I am looking for my first professional role, junior to mid-level, fully remote in Germany or the UK. Tell me what you are building and I will reply within 24 hours.</p>
+    <div class="contact-actions" data-reveal style="--d:140ms">
+      <a class="mail-big" href="mailto:davidbuchan1000@googlemail.com"><span>Email me</span><span class="mail-addr">davidbuchan1000@googlemail.com</span><span class="mail-arrow" aria-hidden="true">↗</span></a>
+      <a class="btn btn-outline" href="/assets/david-buchan-cv.pdf" download>Download CV</a>
+    </div>
+    <div class="contact-links" data-reveal style="--d:200ms"><a href="https://www.linkedin.com/in/david-a-buchan/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/Reaver1000" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://remotenotamerica.substack.com" target="_blank" rel="noopener noreferrer">Substack <span aria-hidden="true">↗</span></a><a href="https://dev.to/reaver1000" target="_blank" rel="noopener noreferrer">dev.to <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section></main>
+<footer class="footer">
+  <div class="container footer-in">
+    <p data-snapshot-label>David Buchan · Erfurt, Germany · Snapshot 28 December 2026 · Data from my daily job-market sweep.</p>
+    <div class="footer-links"><a href="https://remotenotamerica.substack.com" target="_blank" rel="noopener noreferrer">Newsletter</a><a href="https://github.com/Reaver1000" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/llms.txt">llms.txt</a></div>
+    <p class="footer-small">Static site, self-hosted fonts, no trackers.</p>
+  </div>
+</footer>
+<script id="live-data" type="application/json">{"snapshot_date": "2026-12-28", "generated_at": "2026-12-29T12:03:35Z", "stats": {"live_postings": 62249, "companies": 1705, "sources": 12, "remote_share": 14.1, "active_non_us": 512, "new_today": 45, "free_roles": 10, "tracked_urls": 146352, "gone_urls": 84103, "snapshots": 35, "pct_pay_disclosed": 19.8, "ads_scanned": 34627, "pct_junior_no_bar": 83.2, "junior_ads": 262, "pct_60_plus": 18.1, "count_60_plus": 11264, "pct_90_plus": 13.3, "count_90_plus": 8280, "remote_count": 8781, "ats_roles": 61546, "boards": 1372}, "roles": [{"title": "GRC Analyst", "company": "infios", "region": "LATAM", "url": "https://infios.wd502.myworkdayjobs.com/en-us/infios/job/remote-mexico/grc-analyst_jr103113", "posted": "2026-12-28", "check_status": 200, "verified_at": "2026-12-29T12:03:35Z"}, {"title": "Senior Customer Success Manager - French speaking (Remote)", "company": "n8n", "region": "Germany", "url": "https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776", "posted": "2026-12-28", "check_status": 200, "verified_at": "2026-12-29T12:03:35Z"}, {"title": "EverPro - Senior Growth Marketing Manager – Fieldpoint Marketing Leader (ABM)(Remote, Canada)", "company": "EverCommerce", "region": "Canada", "url": "https://evercommerce.wd1.myworkdayjobs.com/en-us/evercommerce_careers/job/remote-canada/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--canada-_r-106837", "posted": "2026-12-28", "check_status": 429, "verified_at": null}, {"title": "Sales Leader", "company": "GE HealthCare", "region": "Remote, worldwide", "url": "https://gehc.wd5.myworkdayjobs.com/en-us/gehc_externalsite/job/remote/sales-leader_r4050227-1", "posted": "2026-12-28", "check_status": 429, "verified_at": null}, {"title": "Sr. Associate I, Vision Care Field Sales", "company": "Alcon", "region": "Europe", "url": "https://alcon.wd5.myworkdayjobs.com/en-us/careers_alcon/job/remote---italy/sr-associate-i--vision-care-field-sales_r-2026-51643", "posted": "2026-12-28", "check_status": 429, "verified_at": null}], "links": {"shortlist": "https://github.com/Reaver1000/remote-jobs-outside-the-us", "newsletter": "https://remotenotamerica.substack.com/archive"}}</script>
+<script src="/assets/app.js?v=2" defer></script>
+</body>
+</html>

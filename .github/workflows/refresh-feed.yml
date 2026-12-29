@@ -1,0 +1,61 @@
+name: Refresh live feed from the daily sweep
+
+on:
+  schedule:
+    # 14:40 CET every day, after the morning sweep and dashboard push.
+    - cron: "40 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull the latest site feed
+        id: feed
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, urllib.request
+
+          url = "https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/main/data/site_feed.json"
+          req = urllib.request.Request(url, headers={"User-Agent": "reaver1000-site-refresh"})
+          new = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
+          path = pathlib.Path("_sitegen/data/live.json")
+          old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+          def key(d):
+              return (d.get("snapshot_date", ""), d.get("generated_at", ""))
+
+          changed = key(new) > key(old)
+          if changed:
+              path.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+              print("feed advanced to", key(new))
+          else:
+              print("feed unchanged at", key(old))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write("changed=%s\n" % ("true" if changed else "false"))
+          PY
+
+      - name: Rebuild static pages
+        if: steps.feed.outputs.changed == 'true'
+        run: python _sitegen/build.py --live --out .
+
+      - name: Commit and push if anything changed
+        if: steps.feed.outputs.changed == 'true'
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "site-feed-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add -A
+            DAY=$(python -c 'import json; print(json.load(open("_sitegen/data/live.json"))["snapshot_date"])')
+            git commit -m "Refresh daily feed to $DAY"
+            git push
+          fi

@@ -1,39 +1,63 @@
-# David Buchan — Junior AI & Automation Engineer
+# David Buchan - AI engineer, LLM systems and data automation
 
-> David Buchan is a junior AI engineer, automation engineer and data analyst based in Erfurt, Germany, available for fully remote roles (Germany or UK). He builds automation and data systems end-to-end: Python, SQL, ETL pipelines, LLM API integration, MCP tooling, n8n workflow automation, and test automation with Playwright, Vitest and Supertest. He has trained and fine-tuned a computer-vision model (YOLO26n-cls) with a Whisper + VLM labeling flywheel and published the weights on the Hugging Face hub: https://huggingface.co/Reaver1000/trade-state-classifier. Five years in regulated banking operations at Lloyds Banking Group - a natural fit for fintech teams. A German version of this profile exists at https://reaver1000.github.io/de/
+> David Buchan is an AI engineer in Erfurt, Germany, open to fully remote roles in Germany and the UK. He builds LLM tools, MCP servers, offline-first applications and the daily data pipeline behind Remote, Not America. He holds a BSc (Hons) Computing & IT from the Open University (awarded 2026, Upper Second-class Honours, 2:1) and has 13+ years of operations and systems experience. English native, German C1 spoken, UK citizen with UK-remote eligibility.
 
-David Buchan (also David A. Buchan) has 13+ years of operations experience — Lloyds Banking Group (customer service and call quality analysis), Windows system administrator, Deutsche Post, currently Amazon print production — plus a BSc (Hons) in Computing and IT from the Open University, awarded in 2026 with Upper Second-class Honours (2.1). He has not yet held a professional software engineering title and positions himself honestly as junior/associate level.
+## Key facts
+- Role: AI engineer (LLM tooling, MCP servers, Python data pipelines, TypeScript/React apps).
+- Location: Erfurt, Germany. Fully remote roles in Germany or the UK.
+- Looking for: first professional AI, data or automation role, junior to mid-level.
+- Degree: BSc (Hons) Computing & IT, The Open University, 2026, Upper Second-class Honours (2:1).
+- Background: 13+ years in operations and systems (Lloyds Banking Group, Deutsche Post, Mindstretchers, Amazon).
+- Contact: davidbuchan1000@googlemail.com. Serious enquiries answered within 24 hours.
+- Languages: English native, German C1 spoken.
+- CV (PDF): https://reaver1000.github.io/assets/david-buchan-cv.pdf
 
-He is looking for: junior AI engineer, automation engineer, data analyst, QA automation, application support, or forward-deployed engineer roles. Fully remote from Erfurt, Germany; UK-remote also viable (British citizen, UK address). English native, German C1 spoken.
+## Pages
+- Home (EN): https://reaver1000.github.io/
+- About (EN): https://reaver1000.github.io/about/
+- NodeTrak case study (EN): https://reaver1000.github.io/work/nodetrak/
+- The Daily Sweep case study (EN): https://reaver1000.github.io/work/job-market-sweep/
+- Job Market MCP case study (EN): https://reaver1000.github.io/work/job-market-mcp/
+- Startseite (DE): https://reaver1000.github.io/de/
+- Über mich (DE): https://reaver1000.github.io/de/ueber-mich/
+- Fallstudien (DE): https://reaver1000.github.io/de/work/nodetrak/, https://reaver1000.github.io/de/work/job-market-sweep/, https://reaver1000.github.io/de/work/job-market-mcp/
 
-## Contact
+## Live dataset snapshot (28 December 2026)
+- 62,249 live job postings from 1,705 companies across 12 sources.
+- 14.1% advertise remote. 19.8% disclose pay.
+- 18.1% have been live 60+ days; 13.3% at 90+ days.
+- 146,352 unique URLs tracked across 35 daily snapshots; 84,103 now closed.
+- 512 still-active roles outside the US in the latest weekly window.
+- Newsletter: https://remotenotamerica.substack.com
+- Free shortlist archive: https://github.com/Reaver1000/remote-jobs-outside-the-us
+
+## Verified roles on the website
+The home page loads the latest verified roles from the daily sweep and hides role links when the newest snapshot is more than three days old. Latest snapshot roles:
+- GRC Analyst at infios (LATAM): https://infios.wd502.myworkdayjobs.com/en-us/infios/job/remote-mexico/grc-analyst_jr103113
+- Senior Customer Success Manager - French speaking (Remote) at n8n (Germany): https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776
+- EverPro - Senior Growth Marketing Manager – Fieldpoint Marketing Leader (ABM)(Remote, Canada) at EverCommerce (Canada): https://evercommerce.wd1.myworkdayjobs.com/en-us/evercommerce_careers/job/remote-canada/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--canada-_r-106837
+- Sales Leader at GE HealthCare (Remote, worldwide): https://gehc.wd5.myworkdayjobs.com/en-us/gehc_externalsite/job/remote/sales-leader_r4050227-1
+- Sr. Associate I, Vision Care Field Sales at Alcon (Europe): https://alcon.wd5.myworkdayjobs.com/en-us/careers_alcon/job/remote---italy/sr-associate-i--vision-care-field-sales_r-2026-51643
+
+## Featured project
+- NodeTrak: offline-first PWA for anonymous fault reporting on factory floors, plus a stock tab for small shops. Report rows and stock counts carry no author, device or session column, so attribution is structurally impossible. Reports queue in IndexedDB and sync when the connection returns. Includes workplace setup templates for ten environments (workshop, warehouse, hospital ward, office, kitchen, data centre, lab, construction site, farm, small shop) that set hierarchy labels and issue types. The stock tab imports a 10,000 item CSV catalogue with shelf locations, supports inline counts by staff, manager walk-rounds of one section, low-stock ordering and JSON/CSV export for order systems. React 19, TypeScript, Express, SQLite, Google OAuth. 46 Vitest tests, 5 Playwright specs, WCAG 2.2 AA, 100 Lighthouse accessibility. MIT licence. https://github.com/Reaver1000/nodetrak. Playable browser-only demo of a small shop: https://reaver1000.github.io/nodetrak/
+
+## Other projects
+- Job Market MCP (Claude skill and MCP server, eight query tools over the dataset): https://github.com/Reaver1000/job-market-mcp
+- SQL Query Playground (55 tested SQL templates, in-browser DuckDB WASM demo): https://github.com/Reaver1000/sql-query-builder
+- Remote Job Engine (14-step daily pipeline over nine job sources): https://github.com/Reaver1000/remote-job-engine
+- LLM Contract (schema-first structured extraction with CI-safe eval harness): https://github.com/Reaver1000/llm-contract
+- Trade State Classifier (fine-tuned YOLO26n-cls vision model trained with a Whisper and VLM labelling pipeline).
+
+## Common questions
+- Who is David Buchan? AI engineer in Erfurt, Germany, with a BSc (Hons) Computing & IT (Open University, 2026, 2:1) and 13+ years in operations and systems. Looking for a first professional AI, data or automation role, fully remote in Germany or the UK.
+- What has he built with LLMs and MCP? Job Market MCP (eight tools over his daily dataset), LLM Contract (schema-first structured extraction with eval harness), LLM classification pipelines and production n8n workflow templates.
+- What is NodeTrak? Offline-first PWA for anonymous fault reporting on factory floors, with structural anonymity at the database schema level, plus a stock counting tab for small shops with a 10,000 item catalogue, walk-rounds and low-stock export; React 19, TypeScript, Express, SQLite; 46 Vitest tests and 5 Playwright specs.
+- Is he available for remote roles in Germany and the UK? Yes. UK citizen, based in Erfurt, English native, German C1 spoken.
+
+## Contact and profiles
 - Email: davidbuchan1000@googlemail.com
 - GitHub: https://github.com/Reaver1000
 - LinkedIn: https://www.linkedin.com/in/david-a-buchan/
-- Site: https://reaver1000.github.io/
-- Newsletter (daily remote jobs outside the US, his own measurement pipeline): https://remotenotamerica.substack.com
+- Newsletter: https://remotenotamerica.substack.com
 - Articles: https://dev.to/reaver1000
-- Hugging Face profile: https://huggingface.co/reaver1000
-- Hugging Face forum (technical discussion history): https://discuss.huggingface.co/u/reaver1000
-- Hacker News: https://news.ycombinator.com/user?id=reaver1000
-- Kaggle: https://www.kaggle.com/davidbuchan1000
-- daily.dev: https://daily.dev/davidbuchan
-- CoderLegion (imported technical articles): https://coderlegion.com/user/reaver1000
-- AI Lounge (AI builder community profile): https://ai.lounge.ai/@reaver1000
-
-## Key projects
-- Job Market MCP: Claude skill and MCP server over the daily dataset, eight query tools: https://github.com/Reaver1000/job-market-mcp
-- ETL Data Pipeline: tested composable Python ETL framework with CI - https://github.com/Reaver1000/etl-data-pipeline
-- Remote Job Engine: job discovery with LLM scoring over 30+ ATS boards and nine job sources, 14-step daily pipeline — https://github.com/Reaver1000/remote-job-engine
-- AI Email Summariser: ML + GPT email classification and summarization — https://github.com/Reaver1000/Ai-Email-summariser
-- SQL Query Builder: Streamlit + DuckDB SQL playground, 55 tested templates — https://github.com/Reaver1000/sql-query-builder
-- Trade State Classifier: fine-tuned YOLO26n-cls vision model detecting open positions on trading livestreams (Whisper + VLM labeling flywheel, 100% temporal-validation accuracy) — https://huggingface.co/Reaver1000/trade-state-classifier
-- Live SQL demo on Hugging Face: DuckDB compiled to WebAssembly, runs entirely in the visitor's browser — https://reaver1000-sql-query-playground.static.hf.space
-- Hugging Face profile — https://huggingface.co/reaver1000
-- Data Analysis Demo: reproducible SQL + Python e-commerce analytics, segmentation, automated reporting — https://github.com/Reaver1000/data-analysis-demo
-- Finance Dashboard: TypeScript/React finance analytics with PostgreSQL and advanced SQL — https://github.com/Reaver1000/finance-dashboard
-- Trip Orchestrator: multi-source travel research with Bayesian ranking — https://github.com/Reaver1000/trip-orchestrator
-- Python Automation Toolkit: file automation CLI, 20 tests, CI — https://github.com/Reaver1000/python-automation-toolkit
-
-## Optional
-Hiring for a remote junior AI or automation role? Email davidbuchan1000@googlemail.com. Serious enquiries answered within 24 hours.

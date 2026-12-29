@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" data-feed-url="https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/main/data/site_feed.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NodeTrak case study · Offline-first anonymous fault reporting · David Buchan</title>
+<meta name="description" content="How David Buchan designed and built NodeTrak: an offline-first PWA for anonymous factory-floor fault reporting with schema-level anonymity, IndexedDB sync, Google OAuth, a 10,000 item stock catalogue for small shops, WCAG 2.2 AA and 46 Vitest plus 5 Playwright tests.">
+<meta name="author" content="David Buchan">
+<meta name="theme-color" content="#08111f">
+<link rel="canonical" href="https://reaver1000.github.io/work/nodetrak/">
+<link rel="alternate" hreflang="en" href="https://reaver1000.github.io/work/nodetrak/">
+<link rel="alternate" hreflang="de" href="https://reaver1000.github.io/de/work/nodetrak/">
+<link rel="alternate" hreflang="x-default" href="https://reaver1000.github.io/work/nodetrak/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NodeTrak case study · David Buchan">
+<meta property="og:description" content="Anonymous fault reporting for factory floors and near-real-time shelf counts for small shops: offline-first capture, structural anonymity, tested auth and downtime analytics.">
+<meta property="og:url" content="https://reaver1000.github.io/work/nodetrak/">
+<meta property="og:image" content="https://reaver1000.github.io/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308111f'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff6a1a'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://reaver1000.github.io/#website",
+      "url": "https://reaver1000.github.io/",
+      "name": "David Buchan",
+      "inLanguage": [
+        "en",
+        "de"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://reaver1000.github.io/work/nodetrak/#article",
+      "url": "https://reaver1000.github.io/work/nodetrak/",
+      "headline": "NodeTrak case study",
+      "description": "How David Buchan designed and built NodeTrak: an offline-first PWA for anonymous factory-floor fault reporting with schema-level anonymity, IndexedDB sync, Google OAuth, a 10,000 item stock catalogue for small shops, WCAG 2.2 AA and 46 Vitest plus 5 Playwright tests.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-28",
+      "author": {
+        "@id": "https://reaver1000.github.io/#person"
+      },
+      "publisher": {
+        "@id": "https://reaver1000.github.io/#person"
+      },
+      "mainEntityOfPage": "https://reaver1000.github.io/work/nodetrak/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://reaver1000.github.io/#person",
+      "name": "David Buchan",
+      "alternateName": "David A. Buchan",
+      "jobTitle": "AI engineer",
+      "description": "AI engineer in Erfurt, Germany, building LLM tools, MCP servers, offline-first applications and daily data pipelines. 13+ years in operations and systems. Open to remote AI, data and automation roles in Germany and the UK.",
+      "email": "mailto:davidbuchan1000@googlemail.com",
+      "url": "https://reaver1000.github.io/",
+      "image": "https://reaver1000.github.io/assets/og-card.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Erfurt",
+        "addressRegion": "Thuringia",
+        "addressCountry": "DE"
+      },
+      "knowsLanguage": [
+        "en",
+        "de"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "The Open University"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "BSc (Hons) Computing & IT, Upper Second-class Honours (2:1)",
+        "dateCreated": "2026"
+      },
+      "knowsAbout": [
+        "AI engineering",
+        "LLM API integration",
+        "Model Context Protocol (MCP)",
+        "Claude skills",
+        "structured extraction",
+        "LLM evaluation harnesses",
+        "Python",
+        "SQL",
+        "ETL pipelines",
+        "data engineering",
+        "n8n workflow automation",
+        "Playwright test automation",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "offline-first web applications",
+        "Progressive Web Apps",
+        "OAuth 2.0",
+        "WCAG 2.2 accessibility",
+        "fine-tuning computer vision models",
+        "YOLO object detection",
+        "vision model training and evaluation"
+      ],
+      "sameAs": [
+        "https://github.com/Reaver1000",
+        "https://www.linkedin.com/in/david-a-buchan/",
+        "https://dev.to/reaver1000",
+        "https://remotenotamerica.substack.com",
+        "https://news.ycombinator.com/user?id=reaver1000",
+        "https://daily.dev/davidbuchan",
+        "https://coderlegion.com/user/reaver1000",
+        "https://ai.lounge.ai/@reaver1000"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://reaver1000.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://reaver1000.github.io/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "NodeTrak",
+          "item": "https://reaver1000.github.io/work/nodetrak/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head><body class="lang-en" data-max-age-days="3" data-shortlist-url="https://github.com/Reaver1000/remote-jobs-outside-the-us" data-view-role="View role" data-role-closed="Role closed? See today&#x27;s live list" data-checked="checked" data-listed="listed" data-stale-cta="Today&#x27;s verified shortlist" data-stale-hint="The last sweep is more than three days old, so role links are hidden here. The current verified list lives on GitHub." data-stale-link="Open the live shortlist">
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="nav-in container">
+    <a class="brand" href="/" aria-label="David Buchan">
+      <span class="brand-dot" aria-hidden="true"></span><span>David Buchan</span>
+    </a>
+    <div class="nav-links">
+      <a href="/#work">Work</a>
+      <a href="/about/">About</a>
+      <a href="/#live">Live data</a>
+      <a href="/#faq">FAQ</a>
+    </div>
+    <div class="nav-right">
+      <a class="lang-switch" href="/de/work/nodetrak/" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+      <a class="nav-cv" href="/assets/david-buchan-cv.pdf" download>CV</a>
+      <a class="nav-cta" href="mailto:davidbuchan1000@googlemail.com">Email me</a>
+    </div>
+  </div>
+</nav>
+<main id="main"><header class="page-head case-head">
+  <div class="container">
+    <p class="crumb-line"><a href="/#work">← Work</a></p>
+    <p class="kicker" data-reveal>Case study · Flagship · 2026</p>
+    <h1 data-reveal style="--d:80ms">NodeTrak</h1>
+    <p class="role big" data-reveal style="--d:140ms">Anonymous fault reporting for factory floors.</p>
+    <p class="lead" data-reveal style="--d:200ms">Factories lose hours every week to faults that never reach a maintenance record: the jam cleared by hand, the sensor reset without a work order. NodeTrak lets frontline staff report those faults in a few taps, with or without a network connection, without the report ever being tied to them.</p>
+    <dl class="facts page-facts" data-reveal style="--d:280ms"><div class="fact"><dt>Role</dt><dd>Sole designer and developer</dd></div><div class="fact"><dt>Stack</dt><dd>React 19, TypeScript, Express, SQLite, IndexedDB</dd></div><div class="fact"><dt>Auth</dt><dd>Google Identity Services, JOSE, server-side sessions</dd></div><div class="fact"><dt>Evidence</dt><dd>46 Vitest tests, 5 Playwright specs, WCAG 2.2 AA</dd></div></dl>
+  </div>
+</header>
+<article class="case-body">
+  <div class="container">
+    <figure class="case-figure" data-reveal><img src="/assets/img/nodetrak-dashboard.webp" alt="NodeTrak manager dashboard for a small shop with a stock summary, needs-ordering list, Pareto chart of failures by shelf and downtime events table." loading="lazy"><figcaption>Manager dashboard with the stock summary, ordering list, outage ranking and downtime events.</figcaption></figure>
+    <div class="article-body">
+      
+<p class="case-label">01 / The problem</p>
+<h2>Downtime has a unit. Small faults usually have no record.</h2>
+<p>Manufacturing already has a name and a unit for this loss. Time when a machine was scheduled to run and did not is downtime, and it drives overall equipment effectiveness. A breakdown that halts a line for a day gets recorded and costed. A machine that stops for three minutes every hour loses roughly four hours a week, yet its maintenance record can still show zero unplanned stoppages.</p>
+<p>People stay quiet for a reason. Reporting a recurring fault on your own machine can read as an admission that you cannot handle it. Research on psychological safety and incident reporting points the same way: anonymity and low-friction submission change whether a fault is reported at all. NodeTrak is built around those two levers.</p>
+
+<p class="case-label">02 / What it does</p>
+<h2>Report in seconds. See the cost in one dashboard.</h2>
+<ul>
+<li><strong>Fault wizard.</strong> A step-by-step flow from factory to area, machine, part, issue type and a short description, with <code>Other / Not listed</code> fallbacks so an incomplete registry never blocks a report.</li>
+<li><strong>Offline capture.</strong> Reports are written to IndexedDB and uploaded automatically when the network returns. There is no separate offline mode to learn.</li>
+<li><strong>Manager dashboard.</strong> Pareto ranking by machine, issue type distribution, downtime events derived from failure and resolution pairs, and a recent-report feed.</li>
+<li><strong>Bring machines back online.</strong> A resolution event closes an open failure and calculates how long the machine was down.</li>
+<li><strong>Machine registry and QR labels.</strong> Managers maintain the hierarchy, retire machines without losing history, and print QR labels that open the report wizard on a specific machine.</li>
+<li><strong>Workplace setup templates.</strong> A setup step sets the four hierarchy labels and issue types for the chosen environment: manufacturing workshop, fulfilment warehouse, hospital ward, office, kitchen, data centre, lab, construction site, farm or small shop.</li>
+<li><strong>Stock counts for a small shop.</strong> A catalogue of 10,000 items loads from a supplier or ordering CSV and keeps a shelf location for every item. Staff type what is physically on the shelf straight into the list and press Enter to move on. SQLite search, filters and pages of 25 rows keep the list fast on a phone. Managers set reorder and target levels, review low or out items on the dashboard and export an order list as CSV. Counts are anonymous like fault reports, and every row shows when someone last looked.</li>
+<li><strong>Walk-rounds and ordering.</strong> A manager asks for one section to be counted when it is quiet. Staff start the walk, work down the section in shelf order, hide rows already counted in that walk and pause whenever a customer needs them. Low-stock and recently counted items reach the dashboard within seconds. The same JSON and CSV export is the hook for an order system; predictive ordering is not built in.</li>
+<li><strong>Access control.</strong> Google sign-in, a local allow-list, role-based access and server-side sessions held in HTTP-only cookies.</li>
+</ul>
+<figure class="case-inline"><img src="/assets/img/nodetrak-inventory.webp" width="1000" height="1667" loading="lazy" alt="NodeTrak stock tab with a small shop catalogue, walk-round requests and inline counts in shelf order"><figcaption>Stock counts: a 250 product shop catalogue, a walk-round in progress and the last observed quantity for each shelf.</figcaption></figure>
+
+<p class="case-label">03 / The hard decisions</p>
+<h2>Six choices that shaped the system.</h2>
+<h3>Anonymity lives in the schema, not in a policy</h3>
+<p>A privacy promise that depends on administrators behaving well lasts only as long as their goodwill. In NodeTrak the guarantee is enforced by the table definition:</p>
+<pre><code>CREATE TABLE IF NOT EXISTS logs (
+  id          INTEGER PRIMARY KEY AUTOINCREMENT,
+  log_type    TEXT    NOT NULL DEFAULT 'failure',
+  factory_id  TEXT    NOT NULL,
+  area_id     TEXT    NOT NULL,
+  machine_id  TEXT    NOT NULL,
+  part_id     TEXT,
+  issue_type  TEXT    NOT NULL,
+  description TEXT    NOT NULL DEFAULT '',
+  timestamp   INTEGER NOT NULL
+);</code></pre>
+<p>There is no author, device or session column, so there is no join path to the users table. The query that would attribute a report cannot be written. That is a deliberate trade-off: per-operator analysis becomes impossible, and there is no way to follow up with a reporter for detail. Both were given up so that reports get made at all.</p>
+
+<h3>Capture is decoupled from transmission</h3>
+<p>The wizard writes to IndexedDB and returns. It never waits for the network. A separate poller uploads pending reports when connectivity allows and clears the local queue only after the server confirms receipt:</p>
+<pre><code>const res = await fetch('/api/logs/sync', { /* ... */ });
+if (res.ok) {
+  await clearSyncedLogs(pending.map(p =&gt; p.id));
+}</code></pre>
+<p>That single <code>if</code> gives at-least-once delivery. A report may arrive twice, but it cannot be lost, and for a system designed to correct systematic under-reporting, a duplicate is cheaper than a silent gap. Each batch is inserted in a SQLite transaction on the server.</p>
+
+<h3>Downtime needs a beginning and an end</h3>
+<p>The first version could rank which machine collected the most complaints, but it could not say what they cost. Duration requires knowing when a machine came back, which meant a second event type, a resolution path through the wizard and a pairing function in <code>src/lib/pairLogs.ts</code>. It walks each machine's events in time order as a single-slot state machine and flags the incidents still open.</p>
+
+<h3>Authentication is delegated; authorisation stays local</h3>
+<p>Google verifies who someone is. The application decides what they may do by looking the verified email up in a local allow-list. ID tokens are verified server-side against Google's published keys, checking issuer, audience and <code>email_verified</code>, rather than trusting anything the client sends. Sessions use 64-character random identifiers stored server-side, so sign-out and role changes take effect immediately. In production the server refuses to start without an identity provider. It fails closed instead of serving an open API.</p>
+
+<h3>Accessibility is part of done</h3>
+<p>Automated tools check at most about half of the WCAG criteria, so the audit used four methods: Lighthouse and axe for machine-decidable checks, manual keyboard traversal and NVDA screen-reader testing. After unrelated feature work a re-audit found three new failures, which is a useful reminder that conformance belongs to the current version of the code. The final interface scores 100 for accessibility.</p>
+
+<h3>Ten thousand items should not feel like a spreadsheet</h3>
+<p>A stock list that renders every row at once is unusable on a phone at the end of an aisle. The catalogue stays on the server. Search, area, status and category filters run in SQLite, the browser receives 25 rows at a time, and a walk-round narrows the list to one section in shelf order. Counting is a single input on each row: press Enter to save and focus moves to the next item that still needs counting. A filter hides rows already counted in the current walk, which turns a 2,400 item section into a list of what is left.</p>
+<p>The manager side reads the same tables. Low stock is a SQL condition over the cached last count and the reorder level, so the dashboard, the ordering CSV and the filtered list cannot disagree. Suggested order quantities come from the target level when one is set. A 10,000 row import took about eight seconds on my laptop, and filtered list queries returned in about 10 ms.</p>
+
+<p class="case-label">04 / Evidence</p>
+<h2>What is tested, and how it runs.</h2>
+<ul>
+<li><strong>25 unit tests</strong> cover downtime pairing, open-failure detection, workplace templates, stock item and count validation, walk-round validation and CSV parsing.</li>
+<li><strong>21 integration tests</strong> exercise the real auth middleware and API against in-memory SQLite.</li>
+<li><strong>5 Playwright specs</strong> cover the operator flow and a full offline-to-online sync cycle.</li>
+<li><strong>WCAG 2.2 AA</strong> with 100 Lighthouse accessibility.</li>
+<li><strong>Dockerfile and Fly.io config</strong> with a single SQLite volume; the build compiles the client bundle and a Linux better-sqlite3 binary.</li>
+<li><strong>MIT licence.</strong> The repository includes architecture diagrams, screenshots and a README that explains the trade-offs above.</li>
+</ul>
+<pre><code>npm install
+npm run dev        # http://localhost:3000, development sign-in
+npm test           # 46 Vitest tests
+npm run test:e2e   # Playwright specs</code></pre>
+
+<p class="case-label">05 / What I would do next</p>
+<h2>From a working system to a wider rollout.</h2>
+<p>The next sensible additions are repeat-fault detection per machine and part, a downtime cost view for managers, a German interface for the factories around Erfurt, export and retention policies for works councils, and a guided install flow for shared shop-floor tablets. Each one has a clear user and fits the existing data model without weakening the anonymity guarantee. For stock, the next step is connecting the low-stock export to a shop's ordering system so a suggested order becomes a draft order, then adding a simple sales or delivery feed to compare with shelf counts. The JSON and CSV exports are already the seam for that, without claiming a live till feed.</p>
+
+      <div class="case-links-box">
+        <p class="mini-label">Links and evidence</p>
+        <div class="case-link-row"><a class="case-link-row-item link-arrow" href="https://reaver1000.github.io/nodetrak/" target="_blank" rel="noopener noreferrer">Play the live demo <span aria-hidden="true">↗</span></a><a class="case-link-row-item link-arrow" href="https://github.com/Reaver1000/nodetrak" target="_blank" rel="noopener noreferrer">Source and README on GitHub <span aria-hidden="true">↗</span></a><a class="case-link-row-item link-arrow" href="https://github.com/Reaver1000/nodetrak#design-decisions" target="_blank" rel="noopener noreferrer">Design decisions in the README <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </div>
+    <a class="next-case" href="/work/job-market-sweep/">
+      <span class="mini-label">Next case study</span>
+      <span class="next-title">The Daily Sweep <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</article>
+<section class="s-contact" id="contact">
+  <div class="container">
+    <p class="sec-label" data-reveal>06 / Contact</p>
+    <h2 class="display" data-reveal>Hiring for an AI, data or automation role?</h2>
+    <p class="contact-lead" data-reveal style="--d:80ms">I am looking for my first professional role, junior to mid-level, fully remote in Germany or the UK. Tell me what you are building and I will reply within 24 hours.</p>
+    <div class="contact-actions" data-reveal style="--d:140ms">
+      <a class="mail-big" href="mailto:davidbuchan1000@googlemail.com"><span>Email me</span><span class="mail-addr">davidbuchan1000@googlemail.com</span><span class="mail-arrow" aria-hidden="true">↗</span></a>
+      <a class="btn btn-outline" href="/assets/david-buchan-cv.pdf" download>Download CV</a>
+    </div>
+    <div class="contact-links" data-reveal style="--d:200ms"><a href="https://www.linkedin.com/in/david-a-buchan/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/Reaver1000" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://remotenotamerica.substack.com" target="_blank" rel="noopener noreferrer">Substack <span aria-hidden="true">↗</span></a><a href="https://dev.to/reaver1000" target="_blank" rel="noopener noreferrer">dev.to <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section></main>
+<footer class="footer">
+  <div class="container footer-in">
+    <p data-snapshot-label>David Buchan · Erfurt, Germany · Snapshot 28 December 2026 · Data from my daily job-market sweep.</p>
+    <div class="footer-links"><a href="https://remotenotamerica.substack.com" target="_blank" rel="noopener noreferrer">Newsletter</a><a href="https://github.com/Reaver1000" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/llms.txt">llms.txt</a></div>
+    <p class="footer-small">Static site, self-hosted fonts, no trackers.</p>
+  </div>
+</footer>
+<script id="live-data" type="application/json">{"snapshot_date": "2026-12-28", "generated_at": "2026-12-29T12:03:35Z", "stats": {"live_postings": 62249, "companies": 1705, "sources": 12, "remote_share": 14.1, "active_non_us": 512, "new_today": 45, "free_roles": 10, "tracked_urls": 146352, "gone_urls": 84103, "snapshots": 35, "pct_pay_disclosed": 19.8, "ads_scanned": 34627, "pct_junior_no_bar": 83.2, "junior_ads": 262, "pct_60_plus": 18.1, "count_60_plus": 11264, "pct_90_plus": 13.3, "count_90_plus": 8280, "remote_count": 8781, "ats_roles": 61546, "boards": 1372}, "roles": [{"title": "GRC Analyst", "company": "infios", "region": "LATAM", "url": "https://infios.wd502.myworkdayjobs.com/en-us/infios/job/remote-mexico/grc-analyst_jr103113", "posted": "2026-12-28", "check_status": 200, "verified_at": "2026-12-29T12:03:35Z"}, {"title": "Senior Customer Success Manager - French speaking (Remote)", "company": "n8n", "region": "Germany", "url": "https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776", "posted": "2026-12-28", "check_status": 200, "verified_at": "2026-12-29T12:03:35Z"}, {"title": "EverPro - Senior Growth Marketing Manager – Fieldpoint Marketing Leader (ABM)(Remote, Canada)", "company": "EverCommerce", "region": "Canada", "url": "https://evercommerce.wd1.myworkdayjobs.com/en-us/evercommerce_careers/job/remote-canada/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--canada-_r-106837", "posted": "2026-12-28", "check_status": 429, "verified_at": null}, {"title": "Sales Leader", "company": "GE HealthCare", "region": "Remote, worldwide", "url": "https://gehc.wd5.myworkdayjobs.com/en-us/gehc_externalsite/job/remote/sales-leader_r4050227-1", "posted": "2026-12-28", "check_status": 429, "verified_at": null}, {"title": "Sr. Associate I, Vision Care Field Sales", "company": "Alcon", "region": "Europe", "url": "https://alcon.wd5.myworkdayjobs.com/en-us/careers_alcon/job/remote---italy/sr-associate-i--vision-care-field-sales_r-2026-51643", "posted": "2026-12-28", "check_status": 429, "verified_at": null}], "links": {"shortlist": "https://github.com/Reaver1000/remote-jobs-outside-the-us", "newsletter": "https://remotenotamerica.substack.com/archive"}}</script>
+<script src="/assets/app.js?v=2" defer></script>
+</body>
+</html>
