@@ -340,7 +340,7 @@ def contact_block(contact):
     <h2 class="display" data-reveal>{esc(contact['h2'])}</h2>
     <p class="contact-lead" data-reveal style="--d:80ms">{esc(contact['p'])}</p>
     <div class="contact-actions" data-reveal style="--d:140ms">
-      <a class="mail-big" href="mailto:{MAIL}"><span>{esc(contact['cta'])}</span><span class="mail-addr">{MAIL}</span><span class="mail-arrow" aria-hidden="true">↗</span></a>
+      <a class="mail-big" href="mailto:{MAIL}"><span class="mail-label">{esc(contact['cta'])} <span class="mail-arrow" aria-hidden="true">↗</span></span><span class="mail-addr">{MAIL}</span></a>
       <a class="btn btn-outline" href="/assets/david-buchan-cv.pdf" download>{esc(contact['cv'])}</a>
     </div>
     <div class="contact-links" data-reveal style="--d:200ms">{links}</div>

@@ -494,6 +494,8 @@ h2.display {
 .mail-big:hover { color: var(--orange); border-color: var(--orange); }
 .mail-addr { font: 500 clamp(.82rem, 1.3vw, 1.02rem) var(--mono); letter-spacing: .01em; color: var(--muted-dark); }
 .mail-arrow { color: var(--orange); font-family: var(--serif); }
+.mail-label { display: inline-flex; align-items: baseline; gap: 10px; }
+.mail-addr { overflow-wrap: anywhere; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 12px 26px; padding-bottom: 88px; }
 .contact-links a {
   font: 500 13px var(--mono); letter-spacing: .02em; color: var(--muted-dark);
@@ -560,7 +562,8 @@ h2.display {
   .stat:last-child { grid-column: span 2; }
   .stat-label { font-size: 9.5px; }
   .btn { padding: 12px 18px; font-size: 14px; }
-  .mail-big { gap: 6px 12px; }
+  .mail-big { gap: 6px 12px; display: flex; flex-direction: column; align-items: flex-start; }
+  .mail-label { gap: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
