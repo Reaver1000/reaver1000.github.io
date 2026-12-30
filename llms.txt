@@ -22,22 +22,22 @@
 - Über mich (DE): https://reaver1000.github.io/de/ueber-mich/
 - Fallstudien (DE): https://reaver1000.github.io/de/work/nodetrak/, https://reaver1000.github.io/de/work/job-market-sweep/, https://reaver1000.github.io/de/work/job-market-mcp/
 
-## Live dataset snapshot (28 December 2026)
-- 62,249 live job postings from 1,705 companies across 12 sources.
-- 14.1% advertise remote. 19.8% disclose pay.
-- 18.1% have been live 60+ days; 13.3% at 90+ days.
-- 146,352 unique URLs tracked across 35 daily snapshots; 84,103 now closed.
-- 512 still-active roles outside the US in the latest weekly window.
+## Live dataset snapshot (30 December 2026)
+- 65,648 live job postings from 2,002 companies across 13 sources.
+- 13.7% advertise remote. 19.7% disclose pay.
+- 19.8% have been live 60+ days; 14.5% at 90+ days.
+- 139,807 unique URLs tracked across 37 daily snapshots; 139,807 now closed.
+- 302 still-active roles outside the US in the latest weekly window.
 - Newsletter: https://remotenotamerica.substack.com
 - Free shortlist archive: https://github.com/Reaver1000/remote-jobs-outside-the-us
 
 ## Verified roles on the website
 The home page loads the latest verified roles from the daily sweep and hides role links when the newest snapshot is more than three days old. Latest snapshot roles:
-- GRC Analyst at infios (LATAM): https://infios.wd502.myworkdayjobs.com/en-us/infios/job/remote-mexico/grc-analyst_jr103113
-- Senior Customer Success Manager - French speaking (Remote) at n8n (Germany): https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776
-- EverPro - Senior Growth Marketing Manager – Fieldpoint Marketing Leader (ABM)(Remote, Canada) at EverCommerce (Canada): https://evercommerce.wd1.myworkdayjobs.com/en-us/evercommerce_careers/job/remote-canada/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--canada-_r-106837
-- Sales Leader at GE HealthCare (Remote, worldwide): https://gehc.wd5.myworkdayjobs.com/en-us/gehc_externalsite/job/remote/sales-leader_r4050227-1
-- Sr. Associate I, Vision Care Field Sales at Alcon (Europe): https://alcon.wd5.myworkdayjobs.com/en-us/careers_alcon/job/remote---italy/sr-associate-i--vision-care-field-sales_r-2026-51643
+- Senior Full Stack Product Software Engineer at Dropbox (LATAM): https://jobs.dropbox.com/listing/7172905
+- Sr. Backend Engineer - Charlotte AI (Hybrid, Toronto) at crowdstrike (Canada): https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/canada---remote-on/sr-backend-engineer---charlotte-ai--hybrid--toronto-_r31360-1
+- DevEx Engineering Manager at Prolific (United Kingdom): https://job-boards.eu.greenhouse.io/prolific/jobs/5089886101
+- EU Product Operations Expert - Assets & Liquidity at Bybit (Europe): https://job-boards.eu.greenhouse.io/bybit/jobs/5072030101
+- Senior Manager, Operations Enablement at Affirm (Canada): https://job-boards.greenhouse.io/affirm/jobs/8241579003
 
 ## Featured project
 - NodeTrak: offline-first PWA for anonymous fault reporting on factory floors, plus a stock tab for small shops. Report rows and stock counts carry no author, device or session column, so attribution is structurally impossible. Reports queue in IndexedDB and sync when the connection returns. Includes workplace setup templates for ten environments (workshop, warehouse, hospital ward, office, kitchen, data centre, lab, construction site, farm, small shop) that set hierarchy labels and issue types. The stock tab imports a shop catalogue from CSV with shelf locations, supports inline counts by staff, manager walk-rounds of one section, low-stock ordering and JSON/CSV export for order systems. React 19, TypeScript, Express, SQLite, Google OAuth. 46 Vitest tests, 5 Playwright specs, WCAG 2.2 AA, 100 Lighthouse accessibility. MIT licence. https://github.com/Reaver1000/nodetrak. Playable browser-only demo of a small shop: https://reaver1000.github.io/nodetrak/

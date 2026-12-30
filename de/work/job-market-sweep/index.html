@@ -47,7 +47,7 @@
       "description": "Wie David Buchan The Daily Sweep gebaut hat: eine tägliche Pipeline, die 1.372 Arbeitgeber-Jobbörsen liest, die Region jeder Stelle belegt, über 146.000 URLs verfolgt und ein Dashboard, einen Newsletter und einen MCP-Server veröffentlicht.",
       "inLanguage": "de",
       "datePublished": "2026-12-29",
-      "dateModified": "2026-12-28",
+      "dateModified": "2026-12-30",
       "author": {
         "@id": "https://reaver1000.github.io/#person"
       },
@@ -175,7 +175,7 @@
     <h1 data-reveal style="--d:80ms">The Daily Sweep</h1>
     <p class="role big" data-reveal style="--d:140ms">Eine tägliche Jobmarkt-Pipeline, die nur veröffentlicht, was sie belegen kann.</p>
     <p class="lead" data-reveal style="--d:200ms">Eine Stellenanzeige kann Remote sagen und trotzdem für alle außerhalb der USA geschlossen sein. Eine Junior-Anzeige kann im Kleingedruckten fünf Jahre Erfahrung verlangen. Die meisten Anzeigen nennen kein Gehalt. The Daily Sweep prüft diese Angaben, statt sie zu wiederholen.</p>
-    <dl class="facts page-facts" data-reveal style="--d:280ms"><div class="fact"><dt>Rolle</dt><dd>Alleiniger Entwickler und täglicher Betreiber</dd></div><div class="fact"><dt>Eingaben</dt><dd>1.372 Arbeitgeber-Boards aus 12 Quellen</dd></div><div class="fact"><dt>Snapshot</dt><dd>62.249 Live-Stellen · 1.705 Unternehmen</dd></div><div class="fact"><dt>Ergebnisse</dt><dd>Dashboard, Newsletter, geprüfter Stellen-Feed, MCP-Server</dd></div></dl>
+    <dl class="facts page-facts" data-reveal style="--d:280ms"><div class="fact"><dt>Rolle</dt><dd>Alleiniger Entwickler und täglicher Betreiber</dd></div><div class="fact"><dt>Eingaben</dt><dd>1.372 Arbeitgeber-Boards aus 13 Quellen</dd></div><div class="fact"><dt>Snapshot</dt><dd>65.648 Live-Stellen · 2.002 Unternehmen</dd></div><div class="fact"><dt>Ergebnisse</dt><dd>Dashboard, Newsletter, geprüfter Stellen-Feed, MCP-Server</dd></div></dl>
   </div>
 </header>
 <article class="case-body">
@@ -194,15 +194,15 @@
     <span class="pipe-label">Phase</span>
     <div class="pipe-num" id="pipe-num">01</div>
     <div class="pipe-kicker" id="pipe-kicker">Sweep</div>
-    <h3 id="pipe-title">12 Quellen, ein Lauf.</h3>
+    <h3 id="pipe-title">13 Quellen, ein Lauf.</h3>
     <div class="chips" id="pipe-chips"></div>
     <div class="pipe-progress"><span id="pipe-bar"></span></div>
   </aside>
   <ol class="pipe-steps">
-    <li class="pipe-step" data-index="0"><div class="step-head"><span class="step-num">01</span><span class="step-kicker">Sweep</span></div><h3>12 Quellen, ein Lauf.</h3><p>ATS-Boards, UK- und Deutschland-Job-Lanes, Freehire und weitere öffentliche Quellen laufen im selben Durchgang ein. Der letzte Lauf brachte 61.546 rohe ATS-Stellen von 1.372 Boards. Boards, die fehlschlagen, werden als Fehler protokolliert, nicht aufgefüllt.</p><div class="chips"><span class="chip">1.372 Boards</span><span class="chip">12 Quellen</span><span class="chip">3 Min. Scan</span></div></li>
+    <li class="pipe-step" data-index="0"><div class="step-head"><span class="step-num">01</span><span class="step-kicker">Sweep</span></div><h3>13 Quellen, ein Lauf.</h3><p>ATS-Boards, UK- und Deutschland-Job-Lanes, Freehire und weitere öffentliche Quellen laufen im selben Durchgang ein. Der letzte Lauf brachte 65.004 rohe ATS-Stellen von 1.372 Boards. Boards, die fehlschlagen, werden als Fehler protokolliert, nicht aufgefüllt.</p><div class="chips"><span class="chip">1.372 Boards</span><span class="chip">13 Quellen</span><span class="chip">3 Min. Scan</span></div></li>
     <li class="pipe-step" data-index="1"><div class="step-head"><span class="step-num">02</span><span class="step-kicker">Prüfen</span></div><h3>Unbekannt ist kein Land.</h3><p>Jede Zeile muss ihr Land belegen. Workday-Zeilen werden aus dem JSON-LD-Land gelesen, Greenhouse aus dem Büro des Boards, Ashby und Adzuna aus ihren eigenen Feldern. Ein 403 oder 429 bedeutet unbekannt. Unbekannte Zeilen fallen aus der kostenlosen Auswahl und aus dem Abschnitt Other.</p><div class="chips"><span class="chip">Workday JSON-LD</span><span class="chip">Greenhouse-Büro</span><span class="chip">429 = unbekannt</span></div></li>
-    <li class="pipe-step" data-index="2"><div class="step-head"><span class="step-num">03</span><span class="step-kicker">Snapshot</span></div><h3>62.249 Zeilen, die übrig bleiben.</h3><p>Nach Deduplizierung und US-Prüfungen enthält der Snapshot 62.249 Live-Stellen von 1.705 Unternehmen und 12 Quellen. Jede URL wird über 35 tägliche Snapshots verfolgt: 146.352 insgesamt gesehen, 84.103 inzwischen geschlossen.</p><div class="chips"><span class="chip">62.249 live</span><span class="chip">1.705 Unternehmen</span><span class="chip">146.352 verfolgt</span></div></li>
-    <li class="pipe-step" data-index="3"><div class="step-head"><span class="step-num">04</span><span class="step-kicker">Auswerten</span></div><h3>Dann werden die langweiligen Fragen beantwortet.</h3><p>Die Analyse beantwortet, was eine Stellensuche wirklich braucht: wie viel remote ist (14,1 %), wie viel veraltet oder Ghost ist (13,3 % mit 90+ Tagen), wie selten Gehalt genannt wird (19,8 %) und wie oft Junior-Anzeigen ihre Jahresgrenze verstecken (83,2 %).</p><div class="chips"><span class="chip">14,1 % remote</span><span class="chip">13,3 % mit 90+ Tagen</span><span class="chip">83,2 % ohne Jahresgrenze</span></div></li>
+    <li class="pipe-step" data-index="2"><div class="step-head"><span class="step-num">03</span><span class="step-kicker">Snapshot</span></div><h3>65.648 Zeilen, die übrig bleiben.</h3><p>Nach Deduplizierung und US-Prüfungen enthält der Snapshot 65.648 Live-Stellen von 2.002 Unternehmen und 13 Quellen. Jede URL wird über 37 tägliche Snapshots verfolgt: 139.807 insgesamt gesehen, 139.807 inzwischen geschlossen.</p><div class="chips"><span class="chip">65.648 live</span><span class="chip">2.002 Unternehmen</span><span class="chip">139.807 verfolgt</span></div></li>
+    <li class="pipe-step" data-index="3"><div class="step-head"><span class="step-num">04</span><span class="step-kicker">Auswerten</span></div><h3>Dann werden die langweiligen Fragen beantwortet.</h3><p>Die Analyse beantwortet, was eine Stellensuche wirklich braucht: wie viel remote ist (13,7 %), wie viel veraltet oder Ghost ist (14,5 % mit 90+ Tagen), wie selten Gehalt genannt wird (19,7 %) und wie oft Junior-Anzeigen ihre Jahresgrenze verstecken (82,8 %).</p><div class="chips"><span class="chip">13,7 % remote</span><span class="chip">14,5 % mit 90+ Tagen</span><span class="chip">82,8 % ohne Jahresgrenze</span></div></li>
     <li class="pipe-step" data-index="4"><div class="step-head"><span class="step-num">05</span><span class="step-kicker">Veröffentlichen</span></div><h3>Ein Lauf, mehrere Ergebnisse.</h3><p>Derselbe Snapshot speist ein statisches Dashboard, die kostenlosen und bezahlten Substack-Ausgaben und Job Market MCP, wo acht Werkzeuge die Daten auf Abruf abfragen. Auch diese Website liest einen geprüften Stellen-Feed aus demselben Lauf.</p><div class="chips"><span class="chip">Dashboard</span><span class="chip">Substack</span><span class="chip">MCP</span><span class="chip">Geprüfter Feed</span></div></li>
   </ol>
 </div>
@@ -220,12 +220,12 @@
 <p class="case-label">04 / Ergebnisse</p>
 <h2>Ein Snapshot zum Nachprüfen.</h2>
 <ul>
-<li><strong>62.249 Live-Stellen</strong> von <strong>1.705 Unternehmen</strong> aus <strong>12 Quellen</strong> im Snapshot vom 28. Dezember 2026.</li>
-<li><strong>14,1 % als remote ausgeschrieben</strong> (8.781 Stellen).</li>
-<li><strong>19,8 % nennen ein Gehalt</strong> bei 34.627 geprüften Anzeigen.</li>
-<li><strong>83,2 % der Junior-Anzeigen nennen keine Jahresgrenze</strong> (262 Anzeigen geprüft).</li>
-<li><strong>18,1 % sind 60+ Tage alt</strong> (11.264 Stellen) und <strong>13,3 % sind 90+ Tage alt</strong> (8.280 Stellen).</li>
-<li><strong>146.352 eindeutige URLs</strong> über 35 tägliche Snapshots verfolgt; 84.103 sind inzwischen geschlossen.</li>
+<li><strong>65.648 Live-Stellen</strong> von <strong>2.002 Unternehmen</strong> aus <strong>13 Quellen</strong> im Snapshot vom 30. Dezember 2026.</li>
+<li><strong>13,7 % als remote ausgeschrieben</strong> (9.003 Stellen).</li>
+<li><strong>19,7 % nennen ein Gehalt</strong> bei 34.551 geprüften Anzeigen.</li>
+<li><strong>82,8 % der Junior-Anzeigen nennen keine Jahresgrenze</strong> (267 Anzeigen geprüft).</li>
+<li><strong>19,8 % sind 60+ Tage alt</strong> (12.998 Stellen) und <strong>14,5 % sind 90+ Tage alt</strong> (9.551 Stellen).</li>
+<li><strong>139.807 eindeutige URLs</strong> über 37 tägliche Snapshots verfolgt; 139.807 sind inzwischen geschlossen.</li>
 <li><strong>Geprüfter Stellen-Feed</strong> für diese Website mit HTTP-Prüfung pro Stelle; veraltete Stellen verschwinden nach drei Tagen.</li>
 </ul>
 <p>Die tägliche kostenlose Auswahl wird im öffentlichen Repository remote-jobs-outside-the-us archiviert. Diese Website liest einen geprüften Stellen-Feed aus demselben Snapshot, sodass die auf der Startseite gezeigten Stellen gegen den letzten Lauf geprüft sind.</p>
@@ -259,12 +259,12 @@
 </section></main>
 <footer class="footer">
   <div class="container footer-in">
-    <p data-snapshot-label>David Buchan · Erfurt, Deutschland · Stand 28. Dezember 2026 · Daten aus meinem täglichen Jobmarkt-Sweep.</p>
+    <p data-snapshot-label>David Buchan · Erfurt, Deutschland · Stand 30. Dezember 2026 · Daten aus meinem täglichen Jobmarkt-Sweep.</p>
     <div class="footer-links"><a href="https://remotenotamerica.substack.com" target="_blank" rel="noopener noreferrer">Newsletter</a><a href="https://github.com/Reaver1000" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/llms.txt">llms.txt</a></div>
     <p class="footer-small">Statische Seite, selbst gehostete Schriften, keine Tracker.</p>
   </div>
 </footer>
-<script id="live-data" type="application/json">{"snapshot_date": "2026-12-28", "generated_at": "2026-12-29T12:03:35Z", "stats": {"live_postings": 62249, "companies": 1705, "sources": 12, "remote_share": 14.1, "active_non_us": 512, "new_today": 45, "free_roles": 10, "tracked_urls": 146352, "gone_urls": 84103, "snapshots": 35, "pct_pay_disclosed": 19.8, "ads_scanned": 34627, "pct_junior_no_bar": 83.2, "junior_ads": 262, "pct_60_plus": 18.1, "count_60_plus": 11264, "pct_90_plus": 13.3, "count_90_plus": 8280, "remote_count": 8781, "ats_roles": 61546, "boards": 1372}, "roles": [{"title": "GRC Analyst", "company": "infios", "region": "LATAM", "url": "https://infios.wd502.myworkdayjobs.com/en-us/infios/job/remote-mexico/grc-analyst_jr103113", "posted": "2026-12-28", "check_status": 200, "verified_at": "2026-12-29T12:03:35Z"}, {"title": "Senior Customer Success Manager - French speaking (Remote)", "company": "n8n", "region": "Germany", "url": "https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776", "posted": "2026-12-28", "check_status": 200, "verified_at": "2026-12-29T12:03:35Z"}, {"title": "EverPro - Senior Growth Marketing Manager – Fieldpoint Marketing Leader (ABM)(Remote, Canada)", "company": "EverCommerce", "region": "Canada", "url": "https://evercommerce.wd1.myworkdayjobs.com/en-us/evercommerce_careers/job/remote-canada/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--canada-_r-106837", "posted": "2026-12-28", "check_status": 429, "verified_at": null}, {"title": "Sales Leader", "company": "GE HealthCare", "region": "Remote, worldwide", "url": "https://gehc.wd5.myworkdayjobs.com/en-us/gehc_externalsite/job/remote/sales-leader_r4050227-1", "posted": "2026-12-28", "check_status": 429, "verified_at": null}, {"title": "Sr. Associate I, Vision Care Field Sales", "company": "Alcon", "region": "Europe", "url": "https://alcon.wd5.myworkdayjobs.com/en-us/careers_alcon/job/remote---italy/sr-associate-i--vision-care-field-sales_r-2026-51643", "posted": "2026-12-28", "check_status": 429, "verified_at": null}], "links": {"shortlist": "https://github.com/Reaver1000/remote-jobs-outside-the-us", "newsletter": "https://remotenotamerica.substack.com/archive"}}</script>
+<script id="live-data" type="application/json">{"snapshot_date": "2026-12-30", "generated_at": "2026-12-30T10:57:29Z", "stats": {"live_postings": 65648, "companies": 2002, "sources": 13, "remote_share": 13.7, "active_non_us": 302, "new_today": 36, "free_roles": 10, "tracked_urls": 139807, "gone_urls": 139807, "snapshots": 37, "pct_pay_disclosed": 19.7, "ads_scanned": 34551, "pct_junior_no_bar": 82.8, "junior_ads": 267, "pct_60_plus": 19.8, "count_60_plus": 12998, "pct_90_plus": 14.5, "count_90_plus": 9551, "remote_count": 9003, "ats_roles": 65004, "boards": 1372}, "roles": [{"title": "Senior Full Stack Product Software Engineer", "company": "Dropbox", "region": "LATAM", "url": "https://jobs.dropbox.com/listing/7172905", "posted": "2026-12-29", "check_status": 200, "verified_at": "2026-12-30T10:57:29Z"}, {"title": "Sr. Backend Engineer - Charlotte AI (Hybrid, Toronto)", "company": "crowdstrike", "region": "Canada", "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/canada---remote-on/sr-backend-engineer---charlotte-ai--hybrid--toronto-_r31360-1", "posted": "2026-12-30", "check_status": 200, "verified_at": "2026-12-30T10:57:29Z"}, {"title": "DevEx Engineering Manager", "company": "Prolific", "region": "United Kingdom", "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5089886101", "posted": "2026-12-30", "check_status": 200, "verified_at": "2026-12-30T10:57:29Z"}, {"title": "EU Product Operations Expert - Assets & Liquidity", "company": "Bybit", "region": "Europe", "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5072030101", "posted": "2026-12-29", "check_status": 200, "verified_at": "2026-12-30T10:57:29Z"}, {"title": "Senior Manager, Operations Enablement", "company": "Affirm", "region": "Canada", "url": "https://job-boards.greenhouse.io/affirm/jobs/8241579003", "posted": "2026-12-29", "check_status": 200, "verified_at": "2026-12-30T10:57:29Z"}], "links": {"shortlist": "https://github.com/Reaver1000/remote-jobs-outside-the-us", "newsletter": "https://remotenotamerica.substack.com/archive"}}</script>
 <script src="/assets/app.js?v=2" defer></script>
 </body>
 </html>
